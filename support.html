@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BROSIF player support for Windows PC, including co-op connection troubleshooting and local saves.">
+  <meta name="theme-color" content="#131511">
+  <meta name="referrer" content="no-referrer">
+  <title>Player support | TBoyz</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="shell mast-row">
+  <a class="brand" href="./index.html" aria-label="TBoyz home"><span class="mark" aria-hidden="true">T</span><span>TBoyz</span></a>
+  <nav aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./privacy.html">Privacy</a>
+    <a href="./support.html" aria-current="page">Support</a>
+  </nav>
+</div></header>
+<main id="main" class="shell content">
+  <header class="page-heading"><p class="eyebrow">BROSIF for Windows PC</p><h1>Player support</h1><p>Help with launch, co-op, and save files.</p></header>
+  <div class="support-grid">
+    <div class="prose">
+      <section><h2>Joining a co-op game</h2><p>Use the host’s IP address or hostname and UDP port. The default port is <code>24567</code>. Check that everyone has a compatible game build. If you’re playing on the same network, ask for the host’s local address.</p><p>For internet play, the host may need to allow the game through their firewall and set up UDP port forwarding. BROSIF connects directly to the host.</p></section>
+      <section><h2>Installation or launch</h2><p>If you installed through Microsoft Store, check for updates in the Store Library. Note any error code and whether the issue occurs before or after the BROSIF main menu appears.</p></section>
+      <section><h2>Finding and backing up saves</h2><p>Close BROSIF and open <code>%APPDATA%\Godot\app_userdata\Brosif — Breaker Yard\</code> in Windows File Explorer. Back up this folder before troubleshooting a save. <code>armory_profile.json</code> holds your profile and <code>armory_profile.json.bak</code> is its recovery copy.</p><p><a href="./privacy.html#local-data">Read about local storage and deletion</a>.</p></section>
+    </div>
+    <aside class="contact" id="contact"><h2>Contact TBoyz</h2><p>A verified support and privacy contact is pending in this review copy.</p><h3>What to include</h3><ul><li>Game version and whether you installed it from the Store.</li><li>Your Windows version and the exact error, if shown.</li><li>Steps to reproduce the problem.</li></ul><p>Leave out passwords, IP addresses, and full saves. Check screenshots or logs for personal information before sharing.</p></aside>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell footer-row"><a class="brand" href="./index.html"><span class="mark" aria-hidden="true">T</span><span>TBoyz</span></a><p>Publisher of BROSIF</p></div></footer>
+</body>
+</html>

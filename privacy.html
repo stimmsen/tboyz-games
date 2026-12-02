@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How BROSIF for Windows PC handles local saves, multiplayer information, gameplay diagnostics and privacy.">
+  <meta name="theme-color" content="#131511">
+  <meta name="referrer" content="no-referrer">
+  <title>BROSIF Privacy Policy | TBoyz</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="shell mast-row">
+  <a class="brand" href="./index.html" aria-label="TBoyz home"><span class="mark" aria-hidden="true">T</span><span>TBoyz</span></a>
+  <nav aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./privacy.html" aria-current="page">Privacy</a>
+    <a href="./support.html">Support</a>
+  </nav>
+</div></header>
+<main id="main" class="shell content">
+  <header class="page-heading"><p class="eyebrow">TBoyz · Windows PC</p><h1>BROSIF privacy policy</h1><p>Applies to the Microsoft Store build, version 1.0.0.0. Effective date pending publisher review.</p></header>
+  <div class="policy-grid">
+    <nav class="section-nav" aria-label="Privacy policy sections"><a href="#profile">Profile and accounts</a><a href="#multiplayer">Direct multiplayer</a><a href="#diagnostics">Diagnostics</a><a href="#local-data">Local data and deletion</a><a href="#younger-players">Younger players</a><a href="#website">This website</a><a href="#privacy-contact">Contact</a></nav>
+    <div class="prose">
+      <section id="profile"><h2>Profile and accounts</h2><p>BROSIF supports offline solo play. It does not ask you to register or sign in to Xbox. Microsoft separately handles any account, installation, licensing, or updates required by the Microsoft Store. <a href="https://www.microsoft.com/en-us/privacy/privacystatement">Microsoft Privacy Statement</a></p><p>To restore your game and settings, BROSIF saves your callsign, a randomly generated local profile ID, progress, equipment, in-game credits, and mission and career records on your PC. It also saves your audio and display preferences. TBoyz has no game account or cloud save service for this build.</p></section>
+      <section id="multiplayer"><h2>Direct multiplayer</h2><p>Hosting or joining co-op connects player computers directly. The host can see a client’s IP address and source port. Joining players know the host address and port. The host screen shows local address suggestions. Entering a hostname uses your PC’s configured DNS resolver.</p><p>The host and participants in your session receive your callsign, character, loadout, readiness, relevant Campaign progress, and game results. The host receives gameplay inputs to run the match. Squad results can show statistics with callsigns. For some missions, BROSIF stores the host endpoint, mission identifier, and a reconnect secret locally so you can recover an interrupted run or result. Recovery data is exchanged with the host when needed. The full local profile and its persistent ID stay on your PC.</p><p>BROSIF uses direct UDP without game-level encryption. Choose a callsign that leaves out personal details and share connection information only with people you trust. You can change your callsign in the Armory or play solo to avoid sharing it in multiplayer. The game provides no text or voice chat, publisher matchmaking, or relay.</p></section>
+      <section id="diagnostics"><h2>Diagnostics</h2><p>By default, BROSIF records gameplay diagnostics on your PC. These can include mission and session details, times, results, events, positions on the game map, frame rates, latency, and reconnect events. Generated records use squad slots and omit callsigns, IP addresses, and persistent profile IDs. BROSIF normally keeps the latest 40 session files. The Godot engine also keeps local logs that can include errors, crash details, and graphics device information.</p><p><strong>Personnel File → Export Telemetry</strong> creates a local copy. BROSIF does not automatically upload its gameplay diagnostics or crash logs to TBoyz or a third-party analytics service. Microsoft may collect its own Store and Windows diagnostics and make some reports available to the publisher. <a href="https://support.microsoft.com/en-us/windows/privacy/diagnostics-feedback-and-privacy-in-windows">Windows diagnostics and privacy</a></p></section>
+      <section id="local-data"><h2>Local data and deletion</h2><p>On the tested Windows setup, BROSIF stores readable JSON, configuration, and log files under <code>%APPDATA%\Godot\app_userdata\Brosif — Breaker Yard\</code>. The game does not add file encryption. Close the game before viewing, copying, or deleting these files.</p><p>To stop new gameplay diagnostic records, create or edit <code>telemetry.cfg</code> in this folder and use:</p><pre><code>[telemetry]
+enabled=false</code></pre><p>You can delete <code>telemetry</code>, <code>telemetry_export.json</code>, and <code>logs</code> separately from saved progress. Saves, settings, and the local export can remain after uninstall. Remove the whole BROSIF user-data folder to delete saves, recovery copies, and preferences stored there. This resets local progress. Copies shared with others, backed up elsewhere, or held by Microsoft are handled separately.</p></section>
+      <section id="younger-players"><h2>Younger players</h2><p>BROSIF does not ask for a birth date, verify age, or request parental permission. In multiplayer, callsigns and connection data are shared as described above. Parents and guardians can choose offline solo play and help younger players use a callsign that leaves out their name, age, school, and contact details.</p></section>
+      <section id="website"><h2>This website</h2><p>The TBoyz pages use no analytics, cookies, trackers, forms, or third-party page assets. When served by GitHub Pages, GitHub logs visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages and IP logging</a></p></section>
+      <section id="privacy-contact"><h2>Contact</h2><p>For privacy questions, including concerns from parents or guardians, see <a href="./support.html#contact">TBoyz contact information</a>. A verified contact is pending in this review copy.</p></section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell footer-row"><a class="brand" href="./index.html"><span class="mark" aria-hidden="true">T</span><span>TBoyz</span></a><p>Publisher of BROSIF</p></div></footer>
+</body>
+</html>
